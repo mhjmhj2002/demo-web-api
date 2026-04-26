@@ -1,0 +1,1 @@
+Sempre que o usuário pedir para criar código, consulte o repositório 'CoreCognition' em 'docs/CoreCognition/RULES_INDEX.md' e siga rigorosamente as diretrizes ali descritas para Java 8 e Spring Boot 2.x.
